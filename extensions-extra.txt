@@ -1,4 +1,5 @@
 anthropic.claude-code
+ms-python.python
 usernamehw.errorlens
 ms-python.vscode-pylance
 ms-python.black-formatter

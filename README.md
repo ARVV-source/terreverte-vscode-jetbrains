@@ -1,26 +1,27 @@
-# VS Code estilo JetBrains
+# VS Code, JetBrains style
 
-Mi configuración de VS Code para que se vea y se use como un IDE de JetBrains (IntelliJ, PyCharm, WebStorm): tema, iconos, letra y atajos de teclado.
+My VS Code setup, made to look and work like a JetBrains IDE (IntelliJ, PyCharm, WebStorm): theme, icons, font, layout and keyboard shortcuts.
 
-> Proyecto independiente, sin relación con JetBrains ni con Microsoft.
+> Independent project, not affiliated with JetBrains or Microsoft.
 
-## Qué incluye
+## What you get
 
-- **Tema** oscuro "Islands Dark" e **iconos** de JetBrains
-- **Letra** JetBrains Mono
-- **Atajos** de IntelliJ IDEA
-- **Guardado automático**, como en JetBrains
-- **Acomodo** como la interfaz nueva de JetBrains: iconos en una tira a la izquierda, terminal abajo, ruta del archivo arriba del código, pestañas compactas en una sola fila (máximo 10) y archivos que se abren con doble clic
-- **Python y Java** listos para programar (opcional)
+- **Theme** "Islands Dark" and JetBrains **icons**
+- **Font** JetBrains Mono, in the editor and the terminal
+- **Shortcuts** from IntelliJ IDEA
+- **Layout** like the JetBrains new UI: a vertical tool strip on the left, terminal at the bottom, file path above the code, compact tabs in a single row (10 at most), files open with a double click
+- **Auto save**, like JetBrains
+- **Python and Java** ready to code (optional)
+- **Extras** I use every day: Claude Code, Error Lens, Black for Python, shell and XML formatters, GitHub Actions, CSV colors and a PDF viewer. Telemetry and Copilot are off.
 
-### Lo que no se puede igualar
+### What cannot be copied
 
-- La barra de arriba de JetBrains con el botón de **Run** y el selector de rama. En VS Code la rama aparece abajo a la izquierda.
-- La vista **Estructura** (funciones del archivo). Para tenerla aparte, arrastra la vista **Outline** del explorador a la tira de la izquierda.
+- The JetBrains top bar with the **Run** button and the branch picker. In VS Code the branch shows at the bottom left.
+- The **Structure** tool window. To get something close, drag the **Outline** view from the Explorer to the left strip.
 
-## Instalarlo en Linux
+## Install on Linux
 
-Necesitas [VS Code](https://code.visualstudio.com/), `git`, `curl` y `unzip`.
+You need [VS Code](https://code.visualstudio.com/), `git`, `curl` and `unzip`.
 
 ```bash
 git clone https://github.com/ARVV-source/vscode-jetbrains.git
@@ -28,14 +29,17 @@ cd vscode-jetbrains
 ./install.sh
 ```
 
-Si no quieres Python ni Java, usa `./install.sh --basico`.
+Options:
 
-Al terminar, cierra y vuelve a abrir VS Code. Si ya tenías ajustes, el instalador **los reemplaza**, pero antes guarda una copia junto al original (`settings.json.respaldo-FECHA`).
+- `--basic`: only the theme, icons and shortcuts. No languages and no extras.
+- `--link`: link the settings to this folder instead of copying them. Then a `git pull` updates VS Code on every computer where you use it.
 
-## Instalarlo en Windows o Mac (a mano)
+When it finishes, close and reopen VS Code. If you already had settings or shortcuts, the installer **replaces** them, but first it keeps a backup next to the original (`settings.json.backup-DATE`).
 
-1. **Descarga este repo:** botón verde **Code** → **Download ZIP**, y descomprímelo.
-2. **Instala las extensiones.** Abre una terminal y pega:
+## Install on Windows or Mac (by hand)
+
+1. **Download this repo:** green **Code** button → **Download ZIP**, then unzip it.
+2. **Install the extensions.** Open a terminal and paste:
 
    ```
    code --install-extension k--kato.intellij-idea-keybindings
@@ -43,117 +47,120 @@ Al terminar, cierra y vuelve a abrir VS Code. Si ya tenías ajustes, el instalad
    code --install-extension chadalen.vscode-jetbrains-icon-theme
    ```
 
-   Opcional, para Python y Java:
+   Optional: the extensions in [`extensions-extra.txt`](extensions-extra.txt) and, for Python and Java:
 
    ```
    code --install-extension ms-python.python
    code --install-extension vscjava.vscode-java-pack
    ```
 
-   En Mac, si no existe el comando `code`: abre VS Code, presiona `Cmd+Shift+P` y elige **Shell Command: Install 'code' command in PATH**.
-3. **Instala la letra:** descárgala de [jetbrains.com/mono](https://www.jetbrains.com/lp/mono/), descomprime, selecciona los archivos `.ttf` y ábrelos para instalarlos.
-4. **Copia los ajustes:** en VS Code abre la paleta de comandos (`F1`; en Mac, `Cmd+Shift+A`) y elige **Preferences: Open User Settings (JSON)**. Guarda una copia de lo que tengas y pega el contenido de [`settings.json`](settings.json).
-5. Cierra y vuelve a abrir VS Code.
+   On Mac, if the `code` command does not exist: open VS Code, press `Cmd+Shift+P` and choose **Shell Command: Install 'code' command in PATH**.
+3. **Install the font:** download it from [jetbrains.com/mono](https://www.jetbrains.com/lp/mono/), unzip it, select the `.ttf` files and open them to install.
+4. **Copy the settings:** in VS Code open the command palette (`F1`; on Mac, `Cmd+Shift+A`) and choose **Preferences: Open User Settings (JSON)**. Keep a copy of what you have and paste the content of [`settings.json`](settings.json). Do the same with **Preferences: Open Keyboard Shortcuts (JSON)** and [`keybindings.json`](keybindings.json).
+5. Close and reopen VS Code.
 
-## Atajos
+## Shortcuts
 
-Son los de Windows y Linux. En Mac cambian: la extensión usa los de IntelliJ para Mac.
+These are the Windows and Linux ones. On Mac they change: the extension uses the IntelliJ shortcuts for Mac.
 
-### Si solo te aprendes cinco
+### If you only learn five
 
-| Atajo | Qué hace |
+| Shortcut | What it does |
 |---|---|
-| `Shift` `Shift` | Buscar un archivo |
-| `Ctrl+Shift+A` | Buscar cualquier acción o comando |
-| `Alt+Enter` | Arreglo rápido (importar, corregir el error, etc.) |
-| `Shift+F6` | Renombrar en todo el proyecto |
-| `Ctrl+B` | Ir a donde está definido |
+| `Shift` `Shift` | Find a file |
+| `Ctrl+Shift+A` | Find any action or command |
+| `Alt+Enter` | Quick fix (import, fix the error, etc.) |
+| `Shift+F6` | Rename across the project |
+| `Ctrl+B` | Go to definition |
 
-### Editar
+### Edit
 
-| Atajo | Qué hace |
+| Shortcut | What it does |
 |---|---|
-| `Ctrl+D` | Duplicar la línea o la selección |
-| `Ctrl+Y` | **Borrar** la línea |
-| `Ctrl+Shift+Z` | Rehacer |
-| `Ctrl+/` | Comentar la línea |
-| `Ctrl+Shift+/` | Comentar un bloque |
-| `Ctrl+W` / `Ctrl+Shift+W` | Ampliar / reducir la selección |
-| `Alt+J` | Seleccionar la siguiente palabra igual |
-| `Ctrl+Alt+L` | Dar formato al código |
-| `Ctrl+Alt+O` | Ordenar los imports |
+| `Ctrl+D` | Duplicate the line or the selection |
+| `Ctrl+Shift+D` | Duplicate the line (extra) |
+| `Alt+↑` / `Alt+↓` | Move the line up / down (extra) |
+| `Ctrl+Y` | **Delete** the line |
+| `Ctrl+Shift+Z` | Redo |
+| `Ctrl+/` | Comment the line |
+| `Ctrl+Shift+/` | Comment a block |
+| `Ctrl+W` / `Ctrl+Shift+W` | Expand / shrink the selection |
+| `Alt+J` | Select the next matching word |
+| `Ctrl+Alt+L` | Format the code |
+| `Ctrl+Alt+O` | Sort the imports |
 
-### Buscar y moverse
+### Find and move around
 
-| Atajo | Qué hace |
+| Shortcut | What it does |
 |---|---|
-| `Ctrl+R` | Reemplazar en el archivo |
-| `Ctrl+Shift+F` | Buscar en todo el proyecto |
-| `Ctrl+Shift+R` | Reemplazar en todo el proyecto |
-| `Ctrl+N` | Buscar una clase o función |
-| `Ctrl+E` | Archivos recientes |
-| `Ctrl+G` | Ir a una línea |
-| `Ctrl+F12` | Ver las funciones del archivo |
-| `Alt+F7` | Ver dónde se usa |
-| `Ctrl+Alt+B` | Ir a la implementación |
-| `Ctrl+Alt+←` / `Ctrl+Alt+→` | Regresar / avanzar a donde estabas |
-| `Alt+←` / `Alt+→` | Pestaña anterior / siguiente |
-| `Ctrl+Q` | Ver la documentación |
-| `F2` | Ir al siguiente error |
+| `Ctrl+R` | Replace in the file |
+| `Ctrl+Shift+F` | Find in the whole project |
+| `Ctrl+Shift+R` | Replace in the whole project |
+| `Ctrl+N` | Find a class or function |
+| `Ctrl+E` | Recent files |
+| `Ctrl+G` | Go to a line |
+| `Ctrl+F12` | Show the functions in the file |
+| `Alt+F7` | Find usages |
+| `Ctrl+Alt+B` | Go to implementation |
+| `Ctrl+Alt+←` / `Ctrl+Alt+→` | Go back / forward to where you were |
+| `Alt+←` / `Alt+→` | Previous / next tab |
+| `Ctrl+Q` | Show the documentation |
+| `F2` | Go to the next error |
 
-### Paneles
+### Panels
 
-| Atajo | Qué hace |
+| Shortcut | What it does |
 |---|---|
-| `Alt+1` | Archivos del proyecto |
-| `Alt+5` | Depurador |
+| `Alt+1` | Project files |
+| `Alt+5` | Debugger |
 | `Alt+9` | Git |
-| `Alt+0` | Problemas |
+| `Alt+0` | Problems |
 | `Alt+F12` | Terminal |
-| `Ctrl+Alt+S` | Ajustes |
-| `Ctrl+F4` | Cerrar la pestaña |
+| `Ctrl+Alt+S` | Settings |
+| `Ctrl+F4` | Close the tab |
 
-### Depurar
+### Debug
 
-| Atajo | Qué hace |
+| Shortcut | What it does |
 |---|---|
-| `Ctrl+F8` | Poner o quitar un punto de interrupción |
-| `Shift+F9` | Iniciar con depurador |
-| `F8` | Siguiente línea |
-| `F7` | Entrar a la función |
-| `F9` | Continuar |
-| `Ctrl+F2` | Detener |
+| `Ctrl+F8` | Toggle a breakpoint |
+| `Shift+F9` | Start with the debugger |
+| `F8` | Next line |
+| `F7` | Step into the function |
+| `F9` | Continue |
+| `Ctrl+F2` | Stop |
 
-## Ojo si vienes de VS Code
+## Careful if you come from VS Code
 
-- `Ctrl+Y` ya no rehace: **borra la línea**.
-- `Ctrl+W` ya no cierra la pestaña: amplía la selección. Para cerrar usa `Ctrl+F4`.
-- Los archivos **se guardan solos** un segundo después de que dejas de escribir.
+- `Ctrl+Y` no longer redoes: it **deletes the line**.
+- `Ctrl+W` no longer closes the tab: it expands the selection. To close, use `Ctrl+F4`.
+- Files **save by themselves** one second after you stop typing.
+- Files in the Explorer open with a **double click**.
 
-## Problemas comunes
+## Common problems
 
-- **Un atajo no hace nada.** Puede que tu escritorio lo use antes. En KDE pasa con `Ctrl+F12` y `Ctrl+F4`; quítalos en *Preferencias del sistema → Atajos de teclado*.
-- **La letra se ve igual que antes.** Cierra VS Code por completo y ábrelo otra vez.
-- **No se ve el menú (Archivo, Editar...).** Está en el botón ☰ de arriba a la izquierda.
+- **A shortcut does nothing.** Your desktop may take it first. On KDE this happens with `Ctrl+F12` and `Ctrl+F4`; remove them in *System Settings → Shortcuts*.
+- **The font looks the same as before.** Close VS Code completely and open it again.
+- **The menu (File, Edit...) is missing.** It is in the ☰ button at the top left.
 
-## Cambiarlo a tu gusto
+## Make it yours
 
-- **Otro tema:** `F1` → **Preferences: Color Theme**. La extensión trae también versiones claras y Darcula.
-- **Tamaño de letra:** cambia `editor.fontSize` en los ajustes.
-- **Apagar el guardado automático:** pon `"files.autoSave": "off"`.
+- **Another theme:** `F1` → **Preferences: Color Theme**. The extension also has light and Darcula versions.
+- **Font size:** change `editor.fontSize` in the settings.
+- **Turn off auto save:** set `"files.autoSave": "off"`.
 
-## Quitarlo
+## Remove it
 
-1. Desinstala las extensiones desde el panel de extensiones.
-2. Restaura tu copia `settings.json.respaldo-FECHA`, o borra `settings.json` para volver a lo de fábrica. En Linux está en `~/.config/Code/User/`.
+1. Uninstall the extensions from the Extensions panel.
+2. Restore your `settings.json.backup-DATE` copy, or delete `settings.json` to go back to the defaults. On Linux it is in `~/.config/Code/User/`.
 
-## Créditos
+## Credits
 
-- Atajos: [IntelliJ IDEA Keybindings](https://github.com/kasecato/vscode-intellij-idea-keybindings)
-- Tema: [WebStorm New UI Theme](https://github.com/eenaree/webstorm-new-ui-theme)
-- Iconos: [JetBrains Icon Theme](https://github.com/cadamsdev/vscode-jetbrains-icon-theme)
-- Letra: [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
+- Shortcuts: [IntelliJ IDEA Keybindings](https://github.com/kasecato/vscode-intellij-idea-keybindings)
+- Theme: [WebStorm New UI Theme](https://github.com/eenaree/webstorm-new-ui-theme)
+- Icons: [JetBrains Icon Theme](https://github.com/cadamsdev/vscode-jetbrains-icon-theme)
+- Font: [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)
 
-## Licencia
+## License
 
-[GPL-3.0-or-later](LICENSE). Las extensiones y la letra tienen sus propias licencias.
+[GPL-3.0-or-later](LICENSE). The extensions and the font have their own licenses.

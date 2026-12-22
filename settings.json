@@ -1,60 +1,110 @@
 {
-  // Look
-  "workbench.colorTheme": "Webstorm Islands Dark",
-  "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
-  "window.titleBarStyle": "custom",
-  "window.commandCenter": true,
-  "window.menuBarVisibility": "compact",
-  "workbench.startupEditor": "none",
-  "workbench.tree.indent": 16,
-  "workbench.editor.enablePreview": false,
-  "explorer.compactFolders": true,
+    // Look
+    "editor.fontFamily": "'JetBrains Mono', monospace",
+    "editor.fontLigatures": true,
+    "editor.fontSize": 13,
+    "editor.minimap.enabled": false,
+    "editor.stickyScroll.enabled": true,
+    "editor.bracketPairColorization.enabled": false,
+    "editor.guides.bracketPairs": "active",
+    "editor.renderWhitespace": "none",
+    "editor.smoothScrolling": true,
+    "editor.cursorBlinking": "smooth",
+    "workbench.tree.indent": 16,
+    "breadcrumbs.enabled": true,
+    "editor.guides.highlightActiveIndentation": true,
+    "editor.scrollbar.verticalScrollbarSize": 8,
+    "editor.scrollbar.horizontalScrollbarSize": 8,
+    "workbench.activityBar.location": "default",
+    "window.commandCenter": true,
+    "workbench.layoutControl.enabled": true,
+    "editor.lineHeight": 1.6,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorWidth": 3,
+    "workbench.colorTheme": "Webstorm Islands Dark",
+    "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+    "window.titleBarStyle": "custom",
+    "window.menuBarVisibility": "compact",
 
-  // Layout like the JetBrains new UI
-  "workbench.activityBar.location": "default",
-  "workbench.sideBar.location": "left",
-  "workbench.panel.defaultLocation": "bottom",
-  "workbench.secondarySideBar.defaultVisibility": "hidden",
-  "window.density.editorTabHeight": "compact",
-  "workbench.tree.renderIndentGuides": "none",
-  "workbench.list.openMode": "doubleClick",
-  "workbench.editor.wrapTabs": false,
-  "workbench.editor.limit.enabled": true,
-  "workbench.editor.limit.value": 10,
-  "workbench.editor.decorations.colors": true,
-  "workbench.editor.decorations.badges": false,
-  "breadcrumbs.enabled": true,
-  "breadcrumbs.filePath": "on",
-  "breadcrumbs.symbolPath": "on",
-  "editor.renderLineHighlight": "line",
+    // Layout like the JetBrains new UI
+    "workbench.sideBar.location": "left",
+    "workbench.panel.defaultLocation": "bottom",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "window.density.editorTabHeight": "compact",
+    "workbench.tree.renderIndentGuides": "none",
+    "workbench.list.openMode": "doubleClick",
+    "workbench.editor.decorations.colors": true,
+    "workbench.editor.decorations.badges": false,
+    "breadcrumbs.filePath": "on",
+    "breadcrumbs.symbolPath": "on",
+    "editor.renderLineHighlight": "line",
 
-  // Editor
-  "editor.fontFamily": "'JetBrains Mono', monospace",
-  "editor.fontSize": 13,
-  "editor.lineHeight": 1.6,
-  "editor.fontLigatures": true,
-  "editor.minimap.enabled": false,
-  "editor.stickyScroll.enabled": true,
-  "editor.bracketPairColorization.enabled": false,
-  "editor.guides.indentation": true,
-  "editor.rulers": [120],
-  "editor.cursorBlinking": "smooth",
-  "editor.inlayHints.enabled": "on",
-  "editor.linkedEditing": true,
-  "editor.suggestSelection": "first",
-  "editor.formatOnPaste": false,
+    // Work for you
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "editor.formatOnSave": false,
+    "editor.linkedEditing": true,
+    "editor.rulers": [120],
+    "editor.inlayHints.enabled": "on",
+    "editor.suggestSelection": "first",
+    "editor.formatOnPaste": false,
+    "explorer.compactFolders": true,
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "debug.inlineValues": "on",
+    "debug.toolBarLocation": "docked",
+    "terminal.integrated.fontFamily": "'JetBrains Mono', monospace",
+    "terminal.integrated.fontSize": 13,
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, .npmrc",
+        "pyproject.toml": "poetry.lock, uv.lock, setup.cfg, requirements*.txt",
+        "*.ts": "${capture}.js, ${capture}.d.ts, ${capture}.js.map",
+        ".gitignore": ".gitattributes, .gitmodules",
+        "README.md": "*.md"
+    },
+    "workbench.editor.enablePreview": false,
+    "workbench.editor.limit.enabled": true,
+    "workbench.editor.limit.value": 10,
+    "workbench.editor.wrapTabs": false,
+    "workbench.startupEditor": "none",
+    "terminal.integrated.enablePersistentSessions": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        "**/.pytest_cache": true
+    },
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/.venv": true,
+        "**/venv": true,
+        "**/__pycache__": true,
+        "**/*.pyc": true
+    },
+    "scm.defaultViewMode": "tree",
+    "git.autofetch": true,
+    "git.confirmSync": false,
+    "terminal.integrated.scrollback": 10000,
 
-  // JetBrains saves by itself
-  "files.autoSave": "afterDelay",
-  "files.autoSaveDelay": 1000,
+    // Python
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    },
 
-  // Refactor and debug
-  "javascript.updateImportsOnFileMove.enabled": "always",
-  "typescript.updateImportsOnFileMove.enabled": "always",
-  "debug.inlineValues": "on",
-  "debug.toolBarLocation": "docked",
+    // Privacy
+    "telemetry.telemetryLevel": "off",
+    "redhat.telemetry.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "workbench.enableExperiments": false,
+    "workbench.settings.enableNaturalLanguageSearch": false,
 
-  // Terminal
-  "terminal.integrated.fontFamily": "'JetBrains Mono', monospace",
-  "terminal.integrated.fontSize": 13
+    // Claude Code
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.hideOnboarding": true
 }

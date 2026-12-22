@@ -1,0 +1,11 @@
+anthropic.claude-code
+usernamehw.errorlens
+ms-python.vscode-pylance
+ms-python.black-formatter
+ms-python.debugpy
+redhat.vscode-xml
+foxundermoon.shell-format
+github.vscode-github-actions
+mechatroner.rainbow-csv
+tomoki1207.pdf
+christian-kohler.path-intellisense

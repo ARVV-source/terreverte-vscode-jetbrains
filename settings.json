@@ -10,6 +10,24 @@
   "workbench.editor.enablePreview": false,
   "explorer.compactFolders": true,
 
+  // Layout like the JetBrains new UI
+  "workbench.activityBar.location": "default",
+  "workbench.sideBar.location": "left",
+  "workbench.panel.defaultLocation": "bottom",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "window.density.editorTabHeight": "compact",
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.list.openMode": "doubleClick",
+  "workbench.editor.wrapTabs": false,
+  "workbench.editor.limit.enabled": true,
+  "workbench.editor.limit.value": 10,
+  "workbench.editor.decorations.colors": true,
+  "workbench.editor.decorations.badges": false,
+  "breadcrumbs.enabled": true,
+  "breadcrumbs.filePath": "on",
+  "breadcrumbs.symbolPath": "on",
+  "editor.renderLineHighlight": "line",
+
   // Editor
   "editor.fontFamily": "'JetBrains Mono', monospace",
   "editor.fontSize": 13,

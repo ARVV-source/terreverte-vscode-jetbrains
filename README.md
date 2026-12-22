@@ -10,7 +10,13 @@ Mi configuración de VS Code para que se vea y se use como un IDE de JetBrains (
 - **Letra** JetBrains Mono
 - **Atajos** de IntelliJ IDEA
 - **Guardado automático**, como en JetBrains
+- **Acomodo** como la interfaz nueva de JetBrains: iconos en una tira a la izquierda, terminal abajo, ruta del archivo arriba del código, pestañas compactas en una sola fila (máximo 10) y archivos que se abren con doble clic
 - **Python y Java** listos para programar (opcional)
+
+### Lo que no se puede igualar
+
+- La barra de arriba de JetBrains con el botón de **Run** y el selector de rama. En VS Code la rama aparece abajo a la izquierda.
+- La vista **Estructura** (funciones del archivo). Para tenerla aparte, arrastra la vista **Outline** del explorador a la tira de la izquierda.
 
 ## Instalarlo en Linux
 

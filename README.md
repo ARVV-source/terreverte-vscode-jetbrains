@@ -24,8 +24,8 @@ My VS Code setup, made to look and work like a JetBrains IDE (IntelliJ, PyCharm,
 You need [VS Code](https://code.visualstudio.com/), `git`, `curl` and `unzip`.
 
 ```bash
-git clone https://github.com/ARVV-source/vscode-jetbrains.git
-cd vscode-jetbrains
+git clone https://github.com/ARVV-source/terreverte-vscode-jetbrains.git
+cd terreverte-vscode-jetbrains
 ./install.sh
 ```
 
